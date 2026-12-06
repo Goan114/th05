@@ -1,6 +1,6 @@
-# 已废弃。此项目将永远不会收到更新。再见。
+# 已废弃。项目更新已经迁移至[Ritosa2333/eagler-touhou](https://github.com/ritosa2333/eagler-touhou)
 
-Deprecated. This project will never receive updates. Goodbye.
+Deprecated. This project was moved to [Ritosa2333/eagler-touhou](https://github.com/ritosa2333/eagler-touhou)
 
 # **这是被vibe coding魔改的uth05win**
 
